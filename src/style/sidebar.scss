@@ -48,7 +48,7 @@
     height: 100vh;
     min-height: 100%;
     margin-left: $sideBarWidth;
-    background: #f0f2f5;
+    background: #f4f5f5;
 
     /* main-content 属性动画 */
     transition: margin-left var(--pure-transition-duration);
@@ -181,7 +181,7 @@
 
     .el-menu-item.is-active.nest-menu > * {
       z-index: 1;
-      color: #fff;
+      color: #000;
     }
 
     .el-menu-item.is-active.nest-menu::before {
@@ -294,7 +294,7 @@
 
     .el-menu-item.is-active.nest-menu > * {
       z-index: 1;
-      color: #fff;
+      color: #000;
     }
 
     .el-menu-item.is-active.nest-menu::before {
@@ -382,7 +382,7 @@
 
     .el-menu-item.is-active.nest-menu > * {
       z-index: 1;
-      color: #fff;
+      color: #000;
     }
 
     .el-menu-item.is-active.nest-menu::before {
