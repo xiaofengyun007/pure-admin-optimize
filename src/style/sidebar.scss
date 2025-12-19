@@ -230,7 +230,7 @@
     /* 无子集的激活菜单背景 */
     .is-active.submenu-title-noDropdown.outer-most > * {
       z-index: 1;
-      color: #fff;
+      color: #000;
     }
 
     .is-active.submenu-title-noDropdown.outer-most::before {
